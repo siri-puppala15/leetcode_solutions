@@ -2,18 +2,12 @@ class Solution(object):
     def isValid(self, s):
         stack = []
         for char in s:
-            if char == '(' or char == '{' or char == '[':
+            if char in "({[":
                 stack.append(char)
-            elif char == ')':
-                if not stack or stack[-1] != '(':
+            else:
+                if not stack:
                     return False
-                stack.pop()
-            elif char == '}':
-                if not stack or stack[-1] != '{':
+                top = stack.pop()
+                if (char == ')' and top != '(') or (char == '}' and top != '{') or (char == ']' and top != '['):
                     return False
-                stack.pop()
-            elif char == ']':
-                if not stack or stack[-1] != '[':
-                    return False
-                stack.pop()
         return len(stack) == 0
