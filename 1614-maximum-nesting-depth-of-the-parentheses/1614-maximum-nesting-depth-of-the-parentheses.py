@@ -1,11 +1,11 @@
 class Solution(object):
     def maxDepth(self, s):
-        p = 0
+        stack = []
         k = 0
         for char in s:
             if char == '(':
-                p += 1
-                k = max(k,p)
+                stack.append(char)
+                k = max(k,len(stack))
             elif char == ')':
-                p -= 1
+                stack.pop()
         return k
