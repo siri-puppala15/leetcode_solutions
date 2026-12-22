@@ -16,7 +16,4 @@ class Solution(object):
                 if not stack or stack[-1] != '[':
                     return False
                 stack.pop()
-        if not stack:
-            return True
-        else:
-            return False
+        return len(stack) == 0
