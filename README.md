@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0875-koko-eating-bananas) |
+| [0946-validate-stack-sequences](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0946-validate-stack-sequences) |
 | [1470-shuffle-the-array](https://github.com/siri-puppala15/leetcode_solutions/tree/master/1470-shuffle-the-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/siri-puppala15/leetcode_solutions/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Dynamic Programming
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0735-asteroid-collision) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0946-validate-stack-sequences](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0946-validate-stack-sequences) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri-puppala15/leetcode_solutions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/siri-puppala15/leetcode_solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/siri-puppala15/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -308,5 +310,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0735-asteroid-collision) |
+| [0946-validate-stack-sequences](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0946-validate-stack-sequences) |
 | [2390-removing-stars-from-a-string](https://github.com/siri-puppala15/leetcode_solutions/tree/master/2390-removing-stars-from-a-string) |
 <!---LeetCode Topics End-->
