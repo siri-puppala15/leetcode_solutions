@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0072-edit-distance) |
 | [0131-palindrome-partitioning](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0132-palindrome-partitioning-ii) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0032-longest-valid-parentheses) |
+| [0071-simplify-path](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/siri-puppala15/leetcode_solutions/tree/master/0735-asteroid-collision) |
